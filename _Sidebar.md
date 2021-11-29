@@ -1,3 +1,4 @@
-* [About the add-on](../Understand-default-line-recognition)
-* [Default line recognition](../wiki/Understand-default-line-recognition)
-* [Field description](../Field-description)
+**Quicklinks**<br>
+[About the add-on](../Understand-default-line-recognition)<br>
+[Default line recognition](../wiki/Understand-default-line-recognition)<br>
+[Field description](../Field-description)<br>
