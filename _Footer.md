@@ -1,0 +1,1 @@
+You can use this code as it is, without any warranty or support by the repository owner or [Continia Software A/S](https://www.continia.com "Continia Software"). You can use the Advanced Line Recognition on your own risk. 
