@@ -6,6 +6,8 @@ On the Document Capture template card you can select the line validation type fr
 1. Default template codeunit
 2. Advanced Line Recognition
 
+![Line validation type on Template card](https://github.com/document-capture/advanced-line-recognition/blob/master/media/images/Template_Card_Line_validation_type.png)
+
 Both options differ only in one important point.
 
 Using the option **default line validation** (codeunit) the system will mark a line only as valid when it captured/identified **_at least_** one of the following field values:
