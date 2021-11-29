@@ -1,2 +1,2 @@
-* [About the add-on](https://github.com/document-capture/advanced-line-recognition/Understand-default-line-recognition)
-* [Default line recognition](https://github.com/document-capture/advanced-line-recognition/Understand-default-line-recognition)
+* [About the add-on](wiki/Understand-default-line-recognition)
+* [Default line recognition](wiki/Understand-default-line-recognition)
